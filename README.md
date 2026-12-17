@@ -171,6 +171,7 @@
 | [0438-find-all-anagrams-in-a-string](https://github.com/aditya0563/Leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0459-repeated-substring-pattern](https://github.com/aditya0563/Leetcode/tree/master/0459-repeated-substring-pattern) |
 | [0520-detect-capital](https://github.com/aditya0563/Leetcode/tree/master/0520-detect-capital) |
+| [0567-permutation-in-string](https://github.com/aditya0563/Leetcode/tree/master/0567-permutation-in-string) |
 | [0678-valid-parenthesis-string](https://github.com/aditya0563/Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0763-partition-labels](https://github.com/aditya0563/Leetcode/tree/master/0763-partition-labels) |
 | [0796-rotate-string](https://github.com/aditya0563/Leetcode/tree/master/0796-rotate-string) |
@@ -696,6 +697,7 @@
 | [0076-minimum-window-substring](https://github.com/aditya0563/Leetcode/tree/master/0076-minimum-window-substring) |
 | [0239-sliding-window-maximum](https://github.com/aditya0563/Leetcode/tree/master/0239-sliding-window-maximum) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/aditya0563/Leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0567-permutation-in-string](https://github.com/aditya0563/Leetcode/tree/master/0567-permutation-in-string) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/aditya0563/Leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/aditya0563/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Queue
